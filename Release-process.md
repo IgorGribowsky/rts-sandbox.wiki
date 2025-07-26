@@ -9,3 +9,4 @@
   - Name: `[X.X.X-label - Short description]`
   - Attach: build archive
   - Release notes
+- Close milestone
